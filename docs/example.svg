@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="262" viewBox="0 0 1020 262" role="img">
+<title>Batch 14 before and after correcting one duplicate ID</title>
+<defs><linearGradient id="bg"><stop stop-color="#10243a"/><stop offset="1" stop-color="#1b1a38"/></linearGradient></defs>
+<rect width="1020" height="262" fill="url(#bg)" rx="18"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#edf5ff">
+<path d="M47 21 32 27v9q0 11 15 18 15-7 15-18v-9Z M40 37l5 5 9-11" fill="none" stroke="#62e4cb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="78" y="46" font-size="25" font-weight="700">DataGuard</text>
+<text x="984" y="44" text-anchor="end" fill="#adc4e3" font-size="17">Batch 14   /   500 simulated orders</text>
+<path d="M32 76H988 M32 166H988" stroke="#35435c"/>
+<g font-size="16" fill="#adbfdb"><text x="34" y="145">Before</text><text x="34" y="210">After correction</text></g>
+<g transform="translate(245,0)">
+<text y="108" fill="#ffba80" font-size="14" letter-spacing="1.2" font-weight="600">QUARANTINED</text>
+<text y="146" fill="#cfdaee" font-size="24">12</text>
+<text y="213" fill="#ffba80" font-size="31" font-weight="700">11</text></g>
+<g transform="translate(480,0)">
+<text y="108" fill="#55e0c4" font-size="14" letter-spacing="1.2" font-weight="600">PASS RATE</text>
+<text y="146" fill="#cfdaee" font-size="24">97.6%</text>
+<text y="213" fill="#55e0c4" font-size="31" font-weight="700">97.8%</text></g>
+<g transform="translate(700,0)">
+<text y="108" fill="#c5a5ff" font-size="14" letter-spacing="1.2" font-weight="600">APPROVED SALES · CAD</text>
+<text y="146" fill="#cfdaee" font-size="24">$46,343.68</text>
+<text y="213" fill="#c5a5ff" font-size="31" font-weight="700">$46,368.18</text></g>
+</g></svg>
