@@ -1,0 +1,70 @@
+.benchPage{font-variant-numeric:tabular-nums;--check:#50dfc1;--csv:#ad94ff}
+.benchPage .flex{flex-wrap:wrap}
+.benchPage button:disabled{opacity:.48;cursor:default}
+.benchToolbar{margin:22px 0 16px}
+.benchToolbar label{display:flex;align-items:center;gap:12px;color:#c2cee5}
+.benchToolbar select{background:#121c30;color:#f2f6ff;min-width:91px}
+.benchNote,.benchProgress{padding:14px 17px;background:linear-gradient(112deg,#112f35,#141d35);border:1px solid #245054;border-radius:12px;color:#79ebd4;font-size:13px}
+.benchNote{display:flex;align-items:center;gap:10px}
+.benchNote.failed{background:#32242d;border-color:#674143;color:#ffb39c}
+.benchProgress progress{width:100%;display:block;height:10px;margin-top:10px;accent-color:#49d3c8}
+.benchLatest{margin:20px 0 12px}
+.benchCards,.benchSizes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.benchCards article{padding:16px 18px;background:radial-gradient(ellipse at top right,color-mix(in srgb,var(--accent) 14%,transparent),transparent 76%),#121a2b;border-color:color-mix(in srgb,var(--accent) 18%,var(--line))}
+.benchCards article>.row{flex-wrap:nowrap;gap:6px}
+.benchCards .row small{color:#c7d5eb}
+.benchCards svg{color:var(--accent)}
+.benchCards b{display:block;font-size:clamp(20px,2vw,29px);margin:7px 0;letter-spacing:-.8px}
+.benchCards .up,.benchTable .validate{color:var(--check)}
+.benchCards .down{color:#ffab8f}
+.benchTable .csv{color:var(--csv)}
+.benchTable td{padding:13px 18px}
+.benchTable tr{cursor:auto}
+.benchTable tbody tr:nth-child(4n+3),.benchTable tbody tr:nth-child(4n+4){background:#141f33}
+.benchChart{background:linear-gradient(140deg,#142239,#121a2c 60%)}
+.benchLegend{font-size:12px;color:#d3def4}
+.benchLegend span:before{content:'';display:inline-block;border-radius:50%;width:9px;height:9px;margin-right:6px;background:var(--check)}
+.benchLegend span+span:before{background:var(--csv)}
+.benchPair{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:center;padding:15px 0;border-bottom:1px solid #2a3650}
+.benchPair:last-child{border:0;padding-bottom:0}
+.benchPair strong,.benchPair small{display:block}
+.benchPair strong{font-size:16px}
+.benchLine{display:flex;align-items:center;gap:12px}
+.benchLine+.benchLine{margin-top:8px}
+.benchLine>span{flex:1;border-radius:4px;height:10px;background:repeating-linear-gradient(to right,#25324a 0%,#25324a calc(25% - 1px),#40506b calc(25% - 1px),#40506b 25%)}
+.benchLine i,.traceBars i{display:block;background:linear-gradient(95deg,#308fba,#4cdcc2);border-radius:4px;height:100%}
+.benchLine b{min-width:82px;text-align:right;font-size:13px;font-weight:600;color:var(--check)}
+.benchLine.csv b{color:var(--csv)}
+.benchLine.csv i,.sampleTrace.csv i{background:linear-gradient(95deg,#6363dd,#b493ff)}
+.benchSamples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sampleTrace{margin-top:15px;font-size:13px;color:var(--check)}
+.sampleTrace.csv{color:var(--csv)}
+.traceBars{height:48px;display:flex;align-items:flex-end;gap:5px;margin:5px 0;border-bottom:1px solid #475066}
+.traceBars i{flex:1;border-radius:3px 3px 0 0}
+.traceBars i:hover{filter:brightness(1.2)}
+.benchSamples p{font-size:12px}
+.benchEmpty{margin-top:16px;text-align:center;padding-block:42px}
+.benchEmpty svg{color:var(--blue);margin-bottom:12px}
+.benchSizes{margin:24px auto 0;max-width:860px}
+.benchSizes div{border:1px solid var(--line);border-radius:12px;padding:16px 8px;background:#101727}
+.benchInfo{margin:18px 0;padding:15px 18px;border:1px solid var(--line);border-radius:12px;background:#11192a}
+.benchInfo summary{color:#c4d6fa;font-weight:500;cursor:pointer}
+.benchInfo p{margin-top:11px;max-width:95ch}
+@media(prefers-reduced-motion:no-preference){
+ .benchCards article,.benchNote{animation:benchTint .8s ease-out}
+ .benchLine i{transform-origin:left;animation:benchGrow .42s ease-out}
+ @keyframes benchTint{from{box-shadow:inset 0 0 0 2px var(--accent,#54ddc4)}}
+ @keyframes benchGrow{from{transform:scaleX(0)}}
+}
+@media(min-width:921px) and (max-height:825px){aside{gap:6px;padding-block:15px}.logo{margin-bottom:13px}aside small{margin-top:6px}aside button,aside a{padding-block:9px}}
+@media(min-width:921px) and (max-width:1160px){aside{padding-inline:9px}aside button,aside a{padding-inline:8px;gap:8px}.benchCards article{padding:13px}.benchCards article svg{display:none}}
+@media(max-width:1020px){.benchCards,.benchSizes{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}}
+@media(max-width:700px){
+ .benchSamples{grid-template-columns:1fr}.benchCards article{padding:12px}.benchCards article svg{display:none}
+ .benchCards small{font-size:12px}.benchCards b{font-size:18px}
+ .benchPair{grid-template-columns:54px 1fr;gap:6px}.benchPair strong{font-size:14px}.benchLine{gap:5px}.benchLine b{min-width:65px;font-size:11px}
+ .benchToolbar nav button{font-size:12px;gap:3px;white-space:nowrap}.benchToolbar nav svg{display:none}
+ .benchChart .benchLegend{gap:9px;font-size:11px}.benchChart p{font-size:12px}
+ aside{gap:3px;padding-inline:6px}aside button,aside a{padding:7px 4px}.logo{margin-right:auto}
+}
+@media(max-width:389px){aside{gap:1px;padding-inline:2px}aside button,aside a{padding-inline:4px}.logo{margin-left:1px}}

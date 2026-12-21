@@ -1,0 +1,50 @@
+.limits{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.limits .flex{flex-wrap:wrap;gap:8px}
+.limits button:disabled{cursor:default;opacity:.48}
+.activeLimits{margin:22px 0 18px;background:linear-gradient(105deg,#182a43,#171d32);border:1px solid #304364;padding:15px 20px;border-radius:13px}
+.activeLimits small{color:#82e6db;font-size:11px;font-weight:700;letter-spacing:1.4px}
+.activeLimits p{color:#d2def5;margin:3px 0 0}
+.activeLimits button,.limitActions button{font-size:13px}
+.activeLimits button{border-color:#384964;background:#152136}
+.activeLimits button:hover{background:#253957}
+.limitGrid{display:grid;gap:16px;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}
+.layout0 .affected{grid-column:1/-1}
+.limitGroup{padding:17px 0;border-bottom:1px solid var(--line)}
+.limitGroup p{margin:2px 0 0}
+.limitGroup h2{font-size:15px}
+.limitFields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.limitFields label{min-width:0;color:#b2c3dc;font-size:12px}
+.limitFields input{color:#f3f6ff;cursor:text;background:#0a1120;width:100%;margin-top:6px;font-size:15px;border-color:#344462;font-variant-numeric:tabular-nums}
+.limitFields input:focus{outline:2px solid var(--accent)}
+.limitFields input::placeholder{color:#93a2bc}
+#limitMode,.limitReport>.row small{color:#8cc6ff}
+.lockNote{padding:16px 0;color:#b8c7dd;display:flex;align-items:center;gap:9px;font-size:13px}
+.lockNote svg,.Released{color:var(--mint)}
+.limitReport{background:radial-gradient(ellipse 94% 78% at 0 0,#193450,transparent),#121a2b}
+.passVisual{display:flex;gap:20px;align-items:center;margin:18px 0;flex-wrap:wrap}
+.passDial{width:106px;height:106px;background:conic-gradient(#4fdac0 var(--pass),#fa8d77 0);border-radius:50%;padding:9px;box-shadow:0 0 26px #54f4d51a}
+.passDial b{display:grid;place-items:center;height:100%;border-radius:50%;background:#101c30;font-size:19px}
+.passVisual h2{font-size:clamp(18px,1.55vw,26px);margin:2px 0}
+.limitBar{margin:12px 0;font-size:13px}
+.limitBar>div+div{height:8px;background:#253350;border-radius:6px;margin-top:5px;overflow:hidden}
+.limitBar span{height:100%;display:block}
+.impactCounts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0;color:#bac8df;font-size:12px}
+.impactCounts b{display:block;font-size:23px;margin-bottom:2px;color:#ff987e}
+.impactCounts>div:nth-child(2) b{color:var(--mint)}
+.impactCounts>div:last-child b,.Changed{color:#c7a7ff}
+.salesImpact,.impactRow{border-top:1px solid var(--line);padding-top:12px;font-size:13px}
+.salesImpact b{overflow-wrap:anywhere}
+.limitError,.Flagged{color:#ffa58a}
+.limitError{margin:24px 0}
+.impactRow{margin:12px 0}
+.impactRow p{margin:3px 0}
+.affected{max-height:515px;overflow:auto;scrollbar-color:#36476a transparent}
+.runIcon.rules{color:#c7a7ff;background:#342756}
+.matrix{min-width:665px}
+@media(max-width:1150px){.passVisual{gap:12px}.passDial{width:88px;height:88px}.passDial b{font-size:16px}}
+@media(max-width:920px){aside button[title="Scan history"] span{display:none}aside button[title="Validation rules"] span{display:block;font-size:12px}}
+@media(max-width:820px){
+ .limitGrid{grid-template-columns:minmax(0,1fr)}
+ .limits nav button{gap:4px;white-space:nowrap}
+}
+@media(max-width:570px){aside button[title="Validation rules"] span{display:none}aside{gap:1px;padding-inline:5px}aside button,aside a{padding-inline:6px}.limits nav svg{display:none}.limits button{font-size:12px}.limitFields{gap:8px}.limitFields input{padding-inline:8px}.passVisual{gap:10px}.passDial{width:80px;height:80px}.activeLimits{padding:12px}.limitActions{gap:7px}.limitActions button{padding-inline:8px}}

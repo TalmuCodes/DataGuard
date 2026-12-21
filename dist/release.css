@@ -1,0 +1,71 @@
+/* Shared navigation, keyboard focus and small-screen controls. */
+:focus-visible{outline:2px solid #97d5ff;outline-offset:3px}
+aside button:focus-visible,td button:focus-visible{outline-offset:-1px}
+.pageSelect{display:none}
+aside .bottom{border-radius:0;border-top:1px solid var(--line);padding-top:17px}
+aside a[download]{color:#b4ceff}
+aside a[download]:hover{background:#1a2941}
+.orderTitle{font-size:26px;margin:14px 0}
+.batchPager{display:flex;gap:8px;justify-content:space-between;margin-top:18px}
+.batchPager button{font-size:12px;padding:8px 6px;color:#bad2fa}
+.incidentGrid{grid-template-columns:minmax(0,1.72fr) minmax(292px,1fr);align-items:start}
+.orderRows .selected{box-shadow:inset 3px 0 0 var(--blue)}
+.orderRows td button{min-width:28px;min-height:26px;justify-content:center}
+.orderRows td:last-child,.orderRows th:last-child{padding-inline:6px 12px}
+.orderRows td:only-child{padding:22px;color:#b5d6e8;font-family:inherit;white-space:normal}
+.orderRows td:not(:first-child){font-variant-numeric:tabular-nums}
+.matrix .cell{font-weight:600;text-shadow:0 1px 3px #0f132e}
+.sources .field code{max-width:100%;overflow-wrap:anywhere}
+.sources .stats,.sources .tools .flex,.scanActions{flex-wrap:wrap}
+.chooser button span{min-width:0;overflow-wrap:anywhere}
+.runTitle,.runTitle>div:last-child{min-width:0}
+.compact aside a{justify-content:center}
+dialog{max-height:92dvh;overflow:auto}
+@media(max-width:1160px){
+ .incidentGrid .queue td,.incidentGrid .queue th{padding-inline:10px}
+ .scanActions{gap:8px}
+ .scanActions button{font-size:13px}
+}
+@media(max-width:920px){
+ #root aside{padding:12px 4%;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+ #root aside .logo{margin:0;font-size:18px;gap:7px}
+ #root aside .logo span{display:inline}
+ #root aside .logo svg{width:29px;height:29px}
+ #root aside button,#root aside a,#root aside small{display:none}
+ .pageSelect{display:block;padding:9px 8px;background:#192944;border-color:#394b71;font-size:13px;max-width:52%}
+ header>small{display:none}
+ header{gap:8px;padding-inline:4%}
+ header .sourceSwitch{padding:7px 9px;font-size:13px}
+ .incidentGrid{grid-template-columns:minmax(0,1fr)}
+ .page{padding-inline:4%}
+ .page h1{font-size:26px}
+ #watchChip:not(:empty){order:3;width:100%}
+ #watchChip button{max-width:100%;flex-wrap:wrap}
+ .page nav{overflow:auto}
+ .benchToolbar,.monitoring .row{min-width:0}
+}
+@media(max-width:570px){
+ .page .scanActions{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .scanActions button{justify-content:center;white-space:nowrap}
+ .scanActions button:first-child:nth-last-child(3){grid-column:1/-1}
+ .page .scanActions button{padding:10px 6px;gap:5px}
+ .page .queue>.row{gap:10px}
+ .queue h2{font-size:15px}
+ .orderRows td,.orderRows th,#root .incidentGrid .orderRows :is(td,th){padding:12px 6px;font-size:12px}
+ .orderRows .tag{font-size:11px;padding:5px}
+ .orderRows td:first-child,.orderRows th:first-child{padding-left:11px}
+ .orderRows td:nth-child(4),.orderRows th:nth-child(4){display:none}
+ .orderRows td button{min-width:20px}
+ .orderRows th:last-child,.orderRows td:last-child{padding-inline:1px 6px}
+ .orderRows td:only-child{padding:20px 10px}
+ .page .ticks{margin-left:23px;gap:0}
+ .ticks button{padding:9px 0}
+ .axis{width:23px}
+ .trend small{font-size:12px}
+ .page .actions button{padding-inline:9px}
+ .sourceDetail{overflow-wrap:anywhere}
+ .history .runTitle{gap:8px}
+ .comparison b{overflow-wrap:anywhere}
+ .storageWarning{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

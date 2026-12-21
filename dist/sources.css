@@ -1,0 +1,49 @@
+[hidden]{display:none}
+button:disabled{opacity:.5;cursor:default}
+header small{margin-right:auto}
+header{padding-block:16px}
+.sourceSwitch{background:#131c2a;max-width:60%;color:#d3e1f7}
+.sourceSwitch span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.page p,.detail,.sourceDetail,.card h2,dialog,.chooser span{overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:18px}
+.tools{margin:28px 0 18px}
+.srcIcon{display:inline-grid;place-items:center;width:43px;height:43px;background:#1b3051;color:#80afff;border-radius:12px;flex:none}
+.srcIcon.csv{background:#133833;color:var(--mint)}
+.flag{background:#3b2e20;color:#ffc287;border-radius:30px;padding:6px 11px;font-size:12px}
+.ok{color:var(--mint);background:#133833}
+.card h2{margin:22px 0 4px;font-size:19px}
+.stats{margin:24px 0 10px;color:#b8c4d7;font-size:13px}
+.stats b{color:var(--mint)}
+.meter{background:#263044;height:6px;border-radius:8px;display:block;overflow:hidden;margin:10px 0 24px}
+.meter>*{display:block;background:var(--mint);height:100%;border-radius:8px}
+.quiet{color:#9cbbff;border:0;padding-inline:6px}
+.drop{background:#101928;border:1px dashed #415c83;display:flex;flex-direction:column;justify-content:center;min-height:168px;width:100%;margin-top:16px}
+.drop svg{color:#86afff;margin-bottom:6px}
+.cards .drop{margin:0;border-radius:14px;min-height:230px}
+.sources details{margin:24px 0;color:var(--dim);line-height:1.7;max-width:780px}
+summary{cursor:pointer}
+.splitPane{grid-template-columns:minmax(245px,1fr) 1.65fr}
+.chooser>button:not(.drop){display:flex;text-align:left;width:100%;margin-top:12px;gap:12px}
+.chooser small{display:block;margin-top:3px}
+.chosen{border-color:#487cef;background:#192942}
+.field{border-bottom:1px solid var(--line);padding:14px 0}
+.actions{margin-top:22px}
+dialog{background:#121a28;color:white;border:1px solid #354664;border-radius:16px;width:min(92vw,520px);padding:24px}
+dialog::backdrop{background:#040712ba;backdrop-filter:blur(4px)}
+dialog p{margin:12px 0 18px}
+dialog label{display:grid;grid-template-columns:1fr 55%;align-items:center;margin-bottom:11px}
+select{background:#141e2e;min-width:0}
+dialog select{width:100%}
+.bar{display:block;width:100%;border:0;font-size:13px;padding:10px 0}
+.bar .meter{margin-bottom:0}
+.kpis article b{overflow-wrap:anywhere}
+.filename{max-width:300px;white-space:normal;overflow-wrap:anywhere}
+.sources .queue td:first-child{font-family:inherit}
+@media(max-width:920px){
+.splitPane{grid-template-columns:1fr}
+aside .bottom,aside a{display:none}
+aside button[title="Data sources"] span{display:block;font-size:12px}
+header{padding-block:9px}
+header small{margin-left:auto;margin-right:0}
+}
+@media(max-width:460px){nav button{padding-inline:2px}.tools .flex{gap:5px}.tools button,.tools a{font-size:12px}.sourceSwitch{max-width:55%}aside{gap:0}}

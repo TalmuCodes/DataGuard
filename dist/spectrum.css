@@ -1,0 +1,62 @@
+body{--panel:#121a2b;--line:#27324a;--dim:#a3b2ca;--mint:#45dfbf;--blue:#84baff;background:radial-gradient(ellipse 74% 480px at 82% -150px,#212048,transparent),#090e1a;min-height:100vh;font-family:Inter,"Segoe UI",system-ui,sans-serif}
+aside{background:linear-gradient(175deg,#11182a,#0c1220 65%,#13172c);border-color:#24304a}
+.logo svg{color:white;background:linear-gradient(135deg,#29c4cb,#5567f7 68%,#9f71f5);padding:5px;width:34px;height:34px;border-radius:11px;box-shadow:0 4px 19px #5270ff3b}
+aside button.on,nav button.on{background:linear-gradient(105deg,#253d70,#2a2857);color:#e1ebff;box-shadow:inset 0 0 0 1px #525dc25c}
+aside button.on svg{color:#9edbff}
+button.primary{background:linear-gradient(110deg,#386eea,#6552dc);border-color:#8188fc;box-shadow:0 4px 18px #475bfc28}
+button.primary:hover{filter:brightness(1.13)}
+.simulator{color:#ffc18e;background:#311f21;border-color:#6d4134}
+.simulator:hover{background:#4d302d}
+.storageMode:before{box-shadow:0 0 8px #50ecb878}
+.kpis article:not(.changed){background:radial-gradient(ellipse 130% 105% at 100% 0%,color-mix(in srgb,var(--accent) 13%,transparent),transparent),var(--panel);border-color:color-mix(in srgb,var(--accent) 20%,var(--line))}
+.kpis article{position:relative;overflow:hidden;border-radius:16px}
+.kpis article .row{flex-wrap:nowrap;gap:6px}
+.kpis article .row small,.comparison>div>small:first-child{color:#ced9ed;font-weight:500}
+.kpis article b{margin-top:6px;font-size:clamp(21px,2.1vw,33px)}
+.metricIcon,.runIcon,.firstRun{display:inline-grid;place-items:center;color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,transparent);border-radius:10px;flex:none;width:32px;height:32px}
+.kpis .metricIcon svg,.kpis .spark{display:block;color:var(--accent)}
+.kpis .spark{margin:10px 0 -7px;width:100%;height:32px}
+.kpis .metricChange{margin-top:14px}
+.trend{background:linear-gradient(135deg,#131d31,#13192b)}
+.plotFrame{display:flex;align-items:stretch;margin-top:12px}
+.axis{display:flex;flex-direction:column;justify-content:space-between;padding:18px 0 10px;width:29px}
+.chart{min-width:0;flex:1}
+#batchReadout{margin-top:13px;color:#bacafb;font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+.ticks .on,.ticks button:hover{background:#373562;color:#e1d9ff}
+.ring{box-shadow:0 0 26px #8875fe1f;margin:17px auto}
+.ring div{width:76%;height:76%}
+.rule .dot{width:9px;height:9px;border-radius:3px}
+.matchCount{background:#2d294f;color:#c4b8ff}
+.history .tools{margin:18px 0}
+.compareList .runCard{padding:22px 24px;background:linear-gradient(160deg,#18243c 0%,#12192b 43%);border-color:#313d59}
+.compareList .runCard:first-child{background:radial-gradient(ellipse 75% 150% at 110% -40%,#352964,transparent),linear-gradient(160deg,#192946,#131a2c 50%);border-color:#414f7a}
+.runTitle{display:flex;align-items:center;gap:12px;min-width:0}
+.runTitle strong{font-size:16px;letter-spacing:-.25px}
+.runTitle p{margin:3px 0 0;font-size:12px}
+.runIcon{--accent:#7ab9ff;width:40px;height:40px;border-radius:12px}
+.runIcon.corrected{--accent:var(--mint)}.runIcon.undo{--accent:#ffb378}.runIcon.import{--accent:#b49cff}
+.comparison{gap:12px;margin:18px 0;border:0;padding:0;font-variant-numeric:tabular-nums}
+.comparison>div{background:linear-gradient(115deg,color-mix(in srgb,var(--accent) 9%,#101525),#101828);border-radius:11px;padding:14px;min-width:0;border:1px solid color-mix(in srgb,var(--accent) 20%,#192135)}
+.comparison svg{color:var(--accent);margin-right:4px;vertical-align:-2px}
+.comparison b{font-size:clamp(18px,1.7vw,26px);letter-spacing:-.6px;line-height:1.3;margin:5px 0}
+.comparison .shift{font-size:12px}
+.comparison .good{color:#5ce7c5}.comparison .info{color:#83c4ff}.comparison .warn{color:#ffad7c}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:22px}
+.ruleLegend{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.ruleLegend strong{font-size:13px}
+.ruleLegend small{font-size:12px}
+.ruleLegend i,.ruleLegend span{display:inline-block;margin-right:4px;vertical-align:middle}
+.ruleLegend i{width:2px;height:13px;background:white}
+.ruleLegend span{width:14px;height:6px;background:#9a91fa;border-radius:4px}
+.pair{font-size:12px;color:#c4d0e6}
+.pair b{color:var(--accent);font-size:13px}
+.rail{background:#263249;position:relative;border-radius:5px;margin:8px 1px 5px;height:7px}
+.rail div{background:var(--accent);border-radius:inherit;height:100%}
+.rail i{position:absolute;top:-3px;margin-left:-1px;height:13px;width:2px;background:white;box-shadow:0 0 2px #0f172a}
+.passed{color:var(--mint);font-size:13px}
+.runCard .flag{background:#402922;color:#ffb67c}.runCard .flag.ok{background:#143c37;color:#63ebcf}
+.firstRun{--accent:#a8a0ff;width:68px;height:68px;border-radius:22px;box-shadow:0 0 0 12px #8b80ff0f,0 0 0 25px #8b80ff06;margin:12px auto 32px}
+.emptyRun .firstRun svg{margin:0;color:inherit}
+.history .emptyRun{background:radial-gradient(ellipse 48% 120% at 50% 0%,#282754,transparent),var(--panel)}
+@media(max-width:1160px){.kpis article{padding:12px}.kpis article b{font-size:21px}.comparison{gap:8px}.comparison>div{padding:11px}.comparison small{font-size:12px}}
+@media(max-width:700px){.compareList .runCard{padding:14px}.comparison b{font-size:17px}.history nav button{font-size:11px;gap:4px}.history nav svg{display:none}.kpis article small{font-size:12px}.metricIcon{height:26px;width:26px}.kpis article b{font-size:clamp(16px,4.6vw,21px)}.kpis .spark{height:26px}.pairs{gap:12px}.runTitle strong{font-size:14px}.chart{height:148px}.comparison svg{display:none}.kpis .row{min-height:30px}.ruleLegend{margin-bottom:10px}.page>.row .flex button{font-size:12px;padding:9px}}

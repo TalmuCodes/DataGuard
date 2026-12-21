@@ -1,0 +1,33 @@
+.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.outcome{--tone:#87b5ff;display:flex;align-items:center;gap:13px;margin:20px 0 0;padding:13px 16px;color:var(--tone);border-radius:11px;border:1px solid color-mix(in srgb,var(--tone) 30%,var(--line));background:color-mix(in srgb,var(--tone) 7%,var(--panel))}
+.outcome.run{--tone:var(--mint)}
+.outcomeText{display:flex;align-items:baseline;gap:5px 14px;flex-wrap:wrap;flex:1;min-width:0;overflow-wrap:anywhere}
+.outcomeText span{color:#c1cdda;font-size:13px;line-height:1.5}
+.outcome button{font-size:13px;padding:7px 9px}
+.outcome .review{background:#352b21;color:#ffd09b;border-color:#665037}
+.outcome .review:hover{background:#4b3c2b}
+.outcome .dismiss{font-size:21px;color:#a8b9c8;border:0;line-height:1}
+.kpis article{font-variant-numeric:tabular-nums;--tone:#80aeff}
+.kpis .good{--tone:var(--mint)}
+.kpis .warn{--tone:#ffb16e}
+.kpis .changed{border-color:color-mix(in srgb,var(--tone) 48%,var(--line));background:color-mix(in srgb,var(--tone) 5%,var(--panel))}
+.metricChange{display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;color:#b2c0d4;font-size:12px;margin-top:11px;overflow-wrap:anywhere}
+.metricChange span{color:var(--tone);font-weight:600;background:color-mix(in srgb,var(--tone) 11%,var(--panel));padding:4px 7px;border-radius:5px}
+@media(prefers-reduced-motion:no-preference){
+  .changed,.fresh{animation:revealMetric 1.5s ease-out}
+  .outcome{animation:showResult .22s ease-out}
+  @keyframes revealMetric{0%,22%{box-shadow:inset 0 0 0 1px var(--tone);background:color-mix(in srgb,var(--tone) 17%,var(--panel))}}
+  @keyframes showResult{from{opacity:.25;transform:translateY(-3px)}}
+}
+@media(max-width:680px){
+  .outcome{display:grid;grid-template-columns:auto 1fr auto;gap:9px;padding:12px}
+  .outcome .dismiss{grid-area:1/3}
+  .outcome .review{grid-area:2/2;justify-self:start}
+  .outcomeText{display:block}
+  .outcomeText span{display:block;margin-top:4px}
+}
+.matchCount{display:inline-block;margin-left:7px;font-weight:500;padding:4px 8px;border-radius:6px}
+.matchCount.filtered{color:#bed5ff;background:#223c65}
+@media(prefers-reduced-motion:no-preference){
+  .matchCount.filtered{animation:showResult .22s ease-out}
+}
